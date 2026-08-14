@@ -17,4 +17,3 @@ elif units <=50:
 else:
     amount = 10*5 + 40*10 + (units-50)*12
 print(amount)    
-
